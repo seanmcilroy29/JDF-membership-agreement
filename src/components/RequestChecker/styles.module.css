@@ -1,0 +1,75 @@
+.checker { margin: 1rem 0 2rem; }
+.search {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  margin-bottom: 1rem;
+}
+.search:focus { outline: 2px solid var(--jdf-blue, #0b6aa8); border-color: transparent; }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.list > li {
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 12px;
+  background: var(--ifm-background-surface-color);
+  overflow: hidden;
+}
+.open { border-color: var(--ifm-color-primary) !important; }
+.q {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.8rem 1rem;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  color: inherit;
+}
+.qtext { flex: 1; font-weight: 600; }
+.verdict {
+  flex: 0 0 7.2rem;
+  white-space: nowrap;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.4rem;
+  border-radius: 999px;
+  color: #fff;
+}
+.no { background: var(--jdf-red, #c8423b); }
+.yes { background: var(--jdf-teal, #1a9c8f); }
+.check { background: var(--jdf-amber, #f29b38); color: #2b1a04; }
+.chev {
+  width: 0.55rem;
+  height: 0.55rem;
+  border: solid currentColor;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+  margin-right: 0.3rem;
+  transition: transform 0.2s ease;
+}
+.open .chev { transform: rotate(225deg); }
+.a { padding: 0 1rem 0.8rem 9.05rem; }
+.a p { margin: 0 0 0.6rem; }
+.meta { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; font-size: 0.9rem; }
+.ref {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.05rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--jdf-blue, #0b6aa8);
+}
+.none { padding: 1rem; }
+.more { display: inline-block; margin-top: 1rem; font-weight: 700; }
+@media (max-width: 700px) {
+  .a { padding-left: 1rem; }
+  .q { flex-wrap: wrap; }
+}

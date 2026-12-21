@@ -1,0 +1,80 @@
+.guide {
+  margin: 0 0 2rem;
+  border-radius: 14px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-top: 5px solid var(--jdf-teal, #549e98);
+  background: var(--ifm-background-surface-color);
+  box-shadow: 0 2px 10px rgba(37, 52, 108, 0.08);
+  overflow: hidden;
+}
+.meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem 1.5rem;
+  padding: 1rem 1.25rem;
+  background: color-mix(in srgb, var(--jdf-blue, #668dce) 12%, var(--ifm-background-surface-color));
+}
+.goal { grid-column: 1 / -1; }
+.k {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ifm-color-emphasis-600);
+}
+.v { font-weight: 600; }
+.steps { list-style: none; margin: 0; padding: 1rem 1.25rem 0.25rem; }
+.steps li {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  padding: 0.6rem 0;
+  border-bottom: 1px dashed var(--ifm-color-emphasis-200);
+}
+.steps li:last-child { border-bottom: 0; }
+.n {
+  flex: 0 0 auto;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--jdf-navy, #25346c);
+  color: #fff;
+  font-weight: 700;
+}
+:global([data-theme='dark']) .n { background: #8fb0e3; color: #10172e; }
+.t { line-height: 1.5; padding-top: 0.2rem; }
+.email {
+  display: inline-block;
+  margin-left: 0.6rem;
+  padding: 0.1rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1px solid var(--jdf-teal, #549e98);
+  color: var(--jdf-teal, #549e98) !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+.email:hover { background: var(--jdf-teal, #549e98); color: #fff !important; }
+.trouble {
+  margin: 0.5rem 1.25rem 1rem;
+  padding: 0.7rem 1rem;
+  border-left: 4px solid var(--jdf-amber, #edb56b);
+  background: color-mix(in srgb, var(--jdf-amber, #edb56b) 16%, var(--ifm-background-surface-color));
+  border-radius: 0 8px 8px 0;
+  font-size: 0.92rem;
+}
+.trouble ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
+.next {
+  display: block;
+  padding: 0.8rem 1.25rem;
+  font-weight: 700;
+  text-align: right;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+  text-decoration: none !important;
+}
+.next:hover { background: var(--ifm-color-emphasis-100); }
+@media (max-width: 600px) { .meta { grid-template-columns: 1fr; } }
