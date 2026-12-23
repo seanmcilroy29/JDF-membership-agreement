@@ -28,7 +28,7 @@ The layers do not overlap. The copyright and patent modes apply to specification
 
 ## Licence, not assignment
 
-Under every option in Appendix B, a member **licenses** its contributions. It keeps ownership of its own material. The one transfer of ownership is of the *collective work* under Copyright Option 1, which belongs to the Project. A request to assign copyright in a contribution is a different arrangement from anything in the package, so refer it to LF Legal before answering.
+Under every option in Appendix B, a member **licenses** its contributions. It keeps the copyright in its own material, and the Project takes no ownership of it. The one transfer of ownership is of the *collective work* under Copyright Option 1, which belongs to the Project. A request to assign copyright in a contribution is a different arrangement from anything in the package, so refer it to LF Legal before answering. The full table is in [Copyright: who owns what](copyright.md#who-owns-what).
 
 ## What staff most often get wrong
 

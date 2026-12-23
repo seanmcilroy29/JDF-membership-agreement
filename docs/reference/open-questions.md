@@ -24,4 +24,4 @@ Every **[TO CONFIRM]** in the guide, in one place. Proposed owner in brackets.
 | Q15 | How does the **JDF Good Standing Policy** relate to Charter §8.6 and the Sponsorship terms? | Sponsorship | JDF General Manager |
 | Q16 | Does v5.0.1 require a **full postal address**? Appia and Margo reject a region or country alone; the template sets no format. Treated as project practice. | What you sign | LF Legal |
 | Q17 | How does **v6.0** lay out the signature areas? Appia describes three areas, including a level selection. | What you sign, How joining works | JDF General Manager |
-
+| Q18 | Is there a **published** LF statement that contributors retain copyright and the Project takes no ownership of contributions, and may projects issue **letters of acknowledgement** for members’ audit needs? The guide relies on the package text and on LF Legal’s general position. | Copyright, Overview | LF Legal |

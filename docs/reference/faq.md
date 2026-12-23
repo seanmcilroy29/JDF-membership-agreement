@@ -133,7 +133,7 @@ Yes, through the "Other" option in the Working Group Charter for code and datase
 <details>
 <summary>Is a contribution an assignment of copyright?</summary>
 
-No. Members license their contributions. Under Copyright Option 1 the Project owns the copyright in the collective work. See [Copyright](../ip/copyright.md).
+No. Members license their contributions and keep the copyright in them; the Project takes no ownership of a contribution. Under Copyright Option 1 the Project owns the copyright in the collective work. See [Copyright](../ip/copyright.md).
 
 </details>
 
