@@ -15,6 +15,8 @@ import Checklist from '@site/src/components/Checklist';
 
 ## Who signs what
 
+The page-by-page layout, with every field, is in [What you sign](./what-you-sign.md). The whole sequence is in [How joining works](./how-joining-works.md).
+
 | Document | Member side | Project / LF side |
 | --- | --- | --- |
 | Membership Agreement (page 2 in the template) | Authorised signatory: name, title, company, email, address, date, **membership level** | Project Chairperson (title "Chairperson"), for the Project |
@@ -39,7 +41,7 @@ Enrolment forms may ask for a billing contact before an organisation has interna
 <Checklist id="signing" title="Signed agreement check" items={[
   {text: 'The document is the project’s current package, with no changes to any page'},
   {text: 'Membership Level is completed on the Membership Agreement'},
-  {text: 'Member legal entity name, signatory name, title, email, address and date are complete'},
+  {text: 'Member legal entity name (as on the LF membership record), signatory name, title, email, date and a full postal address are complete'},
   {text: 'Project Chairperson (or delegate) has countersigned the Membership Agreement'},
   {text: 'Sponsorship Agreement: Fund Name, Sponsorship Level and Fund Participant are completed'},
   {text: 'Sponsorship Agreement: member signature and Linux Foundation acceptance are both present'},

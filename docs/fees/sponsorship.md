@@ -25,7 +25,7 @@ Funded JDF projects collect fees through a **Linux Foundation Directed Fund**, m
 | Termination | Ends automatically if membership in the project ends; the LF may also end it (project stops, material breach, Steering Committee request, law) | §3 |
 | Refunds | **None**, for any reason | §3 |
 | Use of funds | As directed by the Steering Committee, consistent with LF tax-exempt status; the LF has custody and final authority | Body |
-| G&A fee | **9%** of the first $1,000,000 of annual gross receipts, **6%** above | Body |
+| G&A fee | **9%** of the first $1,000,000 of annual gross receipts, **6%** above. Gross receipts include Participation Fees, event revenue and any other receipts supporting the project. | Body |
 
 ## Procurement questions
 
@@ -40,3 +40,7 @@ The agreement has the levels and fees in the project's fee table. A website, enr
 ## Starting before payment
 
 Membership starts on countersignature; fees follow within 30 days. Whether new members start work before payment arrives is a project practice. **[TO CONFIRM]** the standard answer. The Steering Committee can suspend a member that falls behind (Project Charter §8.6).
+
+## JDF's good standing policy
+
+Project Charter §8.6 lets the Steering Committee suspend a funded member that is not current in payments. JDF also publishes a [Good Standing Policy](https://jointdevelopment.org/policies/good-standing-policy/) that sets a payment window after an invoice due date. The copy on the JDF site still carries blank adoption and effective dates, so confirm with the JDF General Manager how it applies to your project. See [Open questions](../reference/open-questions.md), Q15.

@@ -6,7 +6,7 @@ sidebar_label: "Before anything is signed"
 
 import Requirements from '@site/src/components/Requirements';
 
-The Membership Agreement Package has many moving parts. These rules apply to **every organisation, every project, every time**. If you remember nothing else, remember rule 1.
+These rules apply to **every organisation, every project, every time**, whichever version of the package the project uses. If you remember nothing else, remember rule 1.
 
 ## Rule 1: The Membership Agreement is non-negotiable {#rule-1}
 
@@ -16,7 +16,7 @@ The Membership Agreement Package has many moving parts. These rules apply to **e
   watch={["‘We are not asking for changes, just clarification’, followed by a marked-up PDF. Treat it as a request for changes.", "‘Our policy requires our own paper.’ The answer is still the JDF package."]}
 />
 
-Why: a JDF project is a shared legal umbrella. Every member has to be bound by identical terms, or the IP commitments, voting rights and obligations stop lining up. The standard wording used with organisations is:
+Why: a JDF project is a shared legal umbrella. Every member has to be bound by identical terms, or the IP commitments, voting rights and obligations stop lining up. The [JDF FAQ](https://jointdevelopment.org/faq/) makes the same point: projects use the JDF agreements as they are, in the way a project uses the Apache or Creative Commons licences as published. The standard wording used with organisations is:
 
 > Please note that the membership agreement is non-negotiable and cannot be modified, altered or supplemented in any manner. All other organisations have signed it as is, and it will apply uniformly to all future members.
 
@@ -58,7 +58,7 @@ See [Signing and countersigning](joining/signing.md).
 
 ## Rule 7: The IP choices are already made {#rule-7}
 
-The copyright licence and patent mode for each Working Group are fixed in its Working Group Charter before work starts. A joining organisation accepts them; it does not choose them. Patent **exclusions** are a separate, later right of Working Group Participants, used through the Working Group chair. See [Patent exclusions](ip/patent-exclusions.md).
+The copyright licence and patent mode for each Working Group are fixed in its Working Group Charter before work starts. A joining organisation accepts them; it does not choose them. The commitments begin when the organisation **Joins** a Working Group, not when it signs the Membership Agreement. Patent **exclusions** are a separate, later right of Working Group Participants, used through the Working Group chair. Different Working Groups in one project can have different options, so check the charter. See [Patent exclusions](ip/patent-exclusions.md) and [Licences, policies and training](ip/licences-and-resources.md).
 
 ## Rule 8: Nothing is confidential {#rule-8}
 

@@ -12,7 +12,7 @@ import Requirements from '@site/src/components/Requirements';
 
 ## Antitrust
 
-Members may be competitors. They must not discuss **product pricing, methods or channels of distribution, division of markets, allocation of customers**, or anything else competitors should not discuss. Members remain free to build competing products and are not required to market anything based on the project.
+Members may be competitors (Project Charter §13). They must not discuss **product pricing, methods or channels of distribution, division of markets, allocation of customers**, or anything else competitors should not discuss. Members remain free to build competing products and are not required to market anything based on the project.
 
 ## Export
 
@@ -20,4 +20,4 @@ Technical data, software, prototypes and technology may be subject to export con
 
 ## Code of Conduct
 
-Projects adopt the **Community Covenant 1.0**. Concerns go to the Project Chairperson or the JDF General Manager.
+Projects adopt the [**Community Covenant 1.0**](https://community-covenant.net/version/1/0/) (Project Charter §15). Concerns go to the Project Chairperson or the JDF General Manager. JDF also publishes its own [antitrust policy and code of conduct](https://jointdevelopment.org/policies/).
