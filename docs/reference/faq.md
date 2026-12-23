@@ -110,6 +110,34 @@ Only for a later term, with at least 90 days’ notice before the current term e
 ## Intellectual property
 
 <details>
+<summary>Where are the licence and patent policy texts, and is there a course?</summary>
+
+All of them are linked from [Licences, policies and training](../ip/licences-and-resources.md), together with the Linux Foundation's licensing and compliance courses.
+
+</details>
+
+<details>
+<summary>Does the code licence give them a patent licence?</summary>
+
+Not by default. Apache 2.0 and MPL 2.0 contain express patent grants; MIT does not. The specification patent modes cover specifications only. See [Source code and datasets](../ip/code-and-data.md).
+
+</details>
+
+<details>
+<summary>Can a project use a licence that is not in the template?</summary>
+
+Yes, through the "Other" option in the Working Group Charter for code and datasets, if the project names it when it completes the charter. A joining member cannot ask for a different one.
+
+</details>
+
+<details>
+<summary>Is a contribution an assignment of copyright?</summary>
+
+No. Members license their contributions. Under Copyright Option 1 the Project owns the copyright in the collective work. See [Copyright](../ip/copyright.md).
+
+</details>
+
+<details>
 <summary>Can they choose a different patent policy?</summary>
 
 No. Each WG’s patent mode is fixed in its charter. See [Patent modes](../ip/patent-modes.md).

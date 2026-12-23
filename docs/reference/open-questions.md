@@ -18,3 +18,10 @@ Every **[TO CONFIRM]** in the guide, in one place. Proposed owner in brackets.
 | Q9 | Official JDF **brand colours** and self-hosted logo files | `src/css/custom.css` | JDF marketing |
 | Q10 | Will **LF Legal review** this guide before it moves to the JDF repository? | Whole guide | Sean McIlroy |
 | Q11 | Outcome of the 2026 **30-day exclusion policy** vote (Case 7) | Cases | Project lead |
+| Q12 | Which **W3C Patent Policy** version governs Option 4? The template pins the 2004 policy. | Patent modes, Licences hub | LF Legal |
+| Q13 | Does the template mean **CDLA-Permissive-1.0** or 2.0 for data? | Code and data, Licences hub | LF Legal |
+| Q14 | Template drafting quirks: Option 1 heading says “Foundation”, OWF cross-references and “Essential Claim”, OWF execution wording | Copyright, Patent modes | LF Legal |
+| Q15 | How does the **JDF Good Standing Policy** relate to Charter §8.6 and the Sponsorship terms? | Sponsorship | JDF General Manager |
+| Q16 | Does v5.0.1 require a **full postal address**? Appia and Margo reject a region or country alone; the template sets no format. Treated as project practice. | What you sign | LF Legal |
+| Q17 | How does **v6.0** lay out the signature areas? Appia describes three areas, including a level selection. | What you sign, How joining works | JDF General Manager |
+

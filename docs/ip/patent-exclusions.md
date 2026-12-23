@@ -13,7 +13,7 @@ import Requirements from '@site/src/components/Requirements';
 
 ## What an exclusion is
 
-In RAND-RF, Open Web Foundation and W3C modes, a Working Group Participant can **exclude** specific patents or applications from its licensing commitment for a deliverable. It is a right that comes with **participation**, exercised for a particular Draft Deliverable, before it becomes an Approved Deliverable.
+In RAND-RF, Open Web Foundation and W3C modes, a Working Group Participant can **exclude** specific patents or applications from its licensing commitment for a deliverable (Necessary, Granted or Essential Claims, according to the mode). It is a right that comes with **participation**, exercised for a particular Draft Deliverable, before it becomes an Approved Deliverable.
 
 ## How it works
 
@@ -25,6 +25,16 @@ In RAND-RF, Open Web Foundation and W3C modes, a Working Group Participant can *
    - unpublished applications: either the text of the filed application, or the specific part(s) of the Draft Deliverable whose implementation makes the claim necessary (the exclusion is then limited to those parts).
 5. **Anything not listed stays licensed.**
 6. **Publication:** the Chairperson (RAND-RF), Project Chair (OWF) or WG Chair (W3C) publishes Exclusion Notices. Some projects publish them in a `notices.md` file in the specification repository.
+7. **Scope of effect:** for an unpublished application, naming the specific parts of the Draft Deliverable limits the exclusion to those parts. Supplying the application text excludes on the application's own terms.
+
+## Which modes have an Exclusion Notice
+
+| Mode | Notice goes to | Published by |
+| --- | --- | --- |
+| RAND-RF (Option 1) | WG chair | The Chairperson |
+| Open Web Foundation 1.0 (Option 3) | WG chair | The Project Chair |
+| W3C (Option 4) | WG chair | The WG Chair |
+| International (Option 2) | Not by Exclusion Notice. The Common Patent Policy's declaration form records what the holder will license. | The Common Patent Policy process |
 
 ## What an exclusion is not
 

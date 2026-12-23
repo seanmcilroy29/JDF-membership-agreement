@@ -2,6 +2,8 @@ import React, {useEffect} from 'react';
 import {useLocation} from '@docusaurus/router';
 import Admonition from '@theme/Admonition';
 import Content from '@theme-original/DocItem/Content';
+import Journey from '@site/src/components/Journey';
+import {placeInJourney} from '@site/src/data/journey';
 
 function toPlain(node) {
   if (node.tagName === 'UL' || node.tagName === 'OL') {
@@ -99,10 +101,14 @@ function useEmailCopyButtons() {
 // written into each file, so it can be removed in one place once the guide is approved.
 export default function ContentWrapper(props) {
   useEmailCopyButtons();
+  const {pathname} = useLocation();
+  const place = placeInJourney(pathname);
+  const n = place.kind === 'part' ? place.part.n : 0;
   return (
-    <>
+    <div style={{'--part-color': `var(--part-${n})`}}>
+      <Journey place={place} />
       <Admonition type="caution" title="Draft staff guidance, not legal advice. The signed agreement governs. Items marked TO CONFIRM are not yet agreed." />
       <Content {...props} />
-    </>
+    </div>
   );
 }

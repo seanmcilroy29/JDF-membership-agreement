@@ -30,6 +30,16 @@
   --ifm-color-primary-lightest: #1a4d8c;
   --ifm-table-cell-padding: 0.5rem 0.75rem;
   --jdf-gradient: linear-gradient(135deg, var(--jdf-hero-start) 0%, var(--jdf-hero-mid) 55%, var(--jdf-hero-end) 100%);
+
+  /* Journey colours: cool at the start of the process, warm at the end.
+     Part 1 (joining) to Part 6 (fees). "Start" and "Reference" pages use the neutral slate. */
+  --part-0: #5b6b7f;
+  --part-1: #0b6aa8;
+  --part-2: #0e7c9e;
+  --part-3: #13867a;
+  --part-4: #3f8f3a;
+  --part-5: #a8760a;
+  --part-6: #c4600f;
 }
 
 [data-theme='dark'] {
@@ -41,6 +51,13 @@
   --ifm-color-primary-lighter: #a6d4f1;
   --ifm-color-primary-lightest: #cde6f7;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --part-0: #9aa8b8;
+  --part-1: #6db6e8;
+  --part-2: #5cc3de;
+  --part-3: #4cc7b5;
+  --part-4: #86cf6e;
+  --part-5: #e6b34a;
+  --part-6: #f29a5a;
 }
 
 /* The header is always dark, so the white text and icon read well in both colour modes. */
@@ -78,7 +95,7 @@ table { display: table; width: 100%; }
 .markdown h2 {
   margin-top: 2.2rem;
   padding-bottom: 0.35rem;
-  border-bottom: 3px solid var(--jdf-blue);
+  border-bottom: 3px solid var(--part-color, var(--jdf-blue));
   display: inline-block;
 }
 .markdown h3 { color: var(--ifm-color-primary); }
@@ -163,3 +180,43 @@ article .badge, .markdown strong { letter-spacing: 0; }
 /* Requirement and rule callouts used across pages */
 .must { font-weight: 800; color: var(--jdf-red); letter-spacing: 0.04em; }
 .clause { font-size: 0.78rem; font-weight: 700; padding: 0.05rem 0.5rem; border-radius: 999px; border: 1px solid var(--ifm-color-emphasis-300); white-space: nowrap; }
+
+
+/* ---- Journey: where this page sits from start to finish ---- */
+.journey { margin: 0 0 1.25rem; }
+.journey__label {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 0.75rem;
+  font-size: 0.85rem; color: var(--ifm-color-emphasis-700); margin-bottom: 0.4rem;
+}
+.journey__label strong { color: var(--part-color); letter-spacing: 0.04em; text-transform: uppercase; }
+.journey__label .journey__title { color: var(--ifm-font-color-base); font-weight: 700; }
+.journey__steps { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; list-style: none; margin: 0; padding: 0; }
+.journey__steps li { margin: 0; }
+.journey__steps a {
+  display: block; height: 8px; border-radius: 4px;
+  background: var(--seg); opacity: 0.28; transition: opacity 0.15s ease, height 0.15s ease;
+}
+.journey__steps a:hover { opacity: 0.8; }
+.journey__steps .is-done a { opacity: 0.6; }
+.journey__steps .is-current a { opacity: 1; height: 12px; margin-top: -2px; box-shadow: 0 0 0 2px color-mix(in srgb, var(--seg) 25%, transparent); }
+.journey--neutral .journey__steps a { opacity: 0.2; }
+.journey__names { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin: 0.3rem 0 0; padding: 0; list-style: none; font-size: 0.68rem; color: var(--ifm-color-emphasis-600); }
+.journey__names li { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.journey__names .is-current { color: var(--ifm-font-color-base); font-weight: 700; }
+@media screen and (max-width: 700px) { .journey__names { display: none; } }
+
+/* Sidebar: each part carries its colour, so the order reads top to bottom as the journey */
+.theme-doc-sidebar-container .sidebar-part-1 > .menu__list-item-collapsible > .menu__link { border-left: 4px solid var(--part-1); }
+.theme-doc-sidebar-container .sidebar-part-2 > .menu__list-item-collapsible > .menu__link { border-left: 4px solid var(--part-2); }
+.theme-doc-sidebar-container .sidebar-part-3 > .menu__list-item-collapsible > .menu__link { border-left: 4px solid var(--part-3); }
+.theme-doc-sidebar-container .sidebar-part-4 > .menu__list-item-collapsible > .menu__link { border-left: 4px solid var(--part-4); }
+.theme-doc-sidebar-container .sidebar-part-5 > .menu__list-item-collapsible > .menu__link { border-left: 4px solid var(--part-5); }
+.theme-doc-sidebar-container .sidebar-part-6 > .menu__list-item-collapsible > .menu__link { border-left: 4px solid var(--part-6); }
+.theme-doc-sidebar-container .sidebar-part-ref > .menu__list-item-collapsible > .menu__link { border-left: 4px solid var(--part-0); }
+
+/* External links in page content: arrow marker, and they open in a new tab (see src/theme/MDXComponents/A.js) */
+.markdown a[href^='http']::after { content: '\2197'; font-size: 0.75em; margin-left: 0.15em; text-decoration: none; display: inline-block; }
+.markdown .clause a::after, .markdown a.no-external-mark::after { content: none; }
+
+/* Reference tables of licences and policies */
+.markdown table td code { white-space: nowrap; }

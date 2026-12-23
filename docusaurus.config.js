@@ -31,6 +31,9 @@ const config = {
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
         docs: {
+          // Links the first mention of each defined term to the page that explains it.
+          // Runs before Docusaurus resolves .md links, so broken targets fail the build.
+          beforeDefaultRemarkPlugins: [require('./plugins/remark-crosslink')],
           routeBasePath: 'docs',
           sidebarPath: './sidebars.js',
           editUrl: `${REPO}/edit/main/`,
@@ -69,6 +72,7 @@ const config = {
               { label: 'Before anything is signed', to: '/docs/golden-rules' },
               { label: 'Joining and signing', to: '/docs/joining/document-package' },
               { label: 'Intellectual property', to: '/docs/ip/overview' },
+              { label: 'Licences, policies and training', to: '/docs/ip/licences-and-resources' },
             ],
           },
           {
@@ -86,7 +90,8 @@ const config = {
             items: [
               { label: 'jointdevelopment.org', href: SITE },
               { label: 'JDF policies', href: `${SITE}/policies/` },
-              { label: 'Start a project', href: `${SITE}/start-a-project/` },
+              { label: 'Start a project', href: `${SITE}/get-started/` },
+              { label: 'JDF FAQ', href: `${SITE}/faq/` },
               { label: 'GitHub repository', href: REPO },
             ],
           },

@@ -1,1 +1,10 @@
-{"label": "Standard replies", "position": 9, "collapsed": false, "link": {"type": "doc", "id": "emails/index"}}
+{
+  "label": "Standard replies",
+  "position": 9,
+  "collapsed": false,
+  "link": {
+    "type": "doc",
+    "id": "emails/index"
+  },
+  "className": "sidebar-part-ref"
+}
