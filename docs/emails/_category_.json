@@ -1,7 +1,7 @@
 {
   "label": "Standard replies",
   "position": 9,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
     "type": "doc",
     "id": "emails/index"

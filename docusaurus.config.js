@@ -48,6 +48,7 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       colorMode: { defaultMode: 'dark', respectPrefersColorScheme: true },
+      docs: { sidebar: { autoCollapseCategories: true } },
       navbar: {
         title: 'JDF Membership Agreement',
         logo: { alt: 'JDF Membership Agreement guide home', src: 'img/favicon.svg' },

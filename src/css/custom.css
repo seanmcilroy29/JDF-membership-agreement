@@ -88,7 +88,7 @@
 .footer { --ifm-footer-background-color: var(--jdf-hero-start); }
 .footer__logo { margin-bottom: 1rem; }
 
-table { display: table; width: 100%; }
+table { display: table; width: auto; max-width: 100%; }
 
 /* ---- Page polish ---- */
 .markdown h1 { font-size: 2.2rem; letter-spacing: -0.01em; }
@@ -246,7 +246,8 @@ article .badge, .markdown strong { letter-spacing: 0; }
 .markdown details[open], .markdown details[data-collapsed='false'] { padding-bottom: 0.6rem; }
 .markdown ul, .markdown ol { margin-bottom: 0.7rem; }
 .markdown li + li { margin-top: 0.15rem; }
-.theme-doc-sidebar-container .menu__link { font-size: 0.9rem; }
+.theme-doc-sidebar-container .menu__link { font-size: 0.8rem; }
+.table-of-contents__link { font-size: 0.8rem; }
 @media screen and (min-width: 997px) {
   .theme-doc-markdown, article > .theme-doc-markdown { max-width: none; }
 }

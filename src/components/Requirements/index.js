@@ -5,7 +5,7 @@ import styles from './styles.module.css';
  * The "mandatory requirements" panel at the top of every subcategory page.
  * Props:
  *   title   heading, default "Mandatory requirements"
- *   summary one-line plain-English summary
+ *   summary one-line summary
  *   items   [{text, ref?, who?}]  ref = clause reference, who = who it applies to
  *   watch   optional ["things staff get wrong"]
  */
