@@ -29,17 +29,8 @@ Source code **may not be a required element** of an Approved Deliverable specifi
 
 ## Datasets
 
-Datasets follow Appendix A governance. Data contributions are subject to the licence the WG selected:
-
-| Licence | In short |
-| --- | --- |
-| [**CDLA-Permissive-1.0**](https://spdx.org/licenses/CDLA-Permissive-1.0.html) | Permissive. The [CDLA site](https://cdla.dev/version-1-0-license-agreements/) recommends that new collaborations consider [CDLA-Permissive-2.0](https://cdla.dev/permissive-2-0/). |
-| [**CC0 1.0**](https://creativecommons.org/publicdomain/zero/1.0/legalcode) | Public-domain dedication with a fallback licence. |
-| [**Open Use of Data Agreement**](https://spdx.org/licenses/O-UDA-1.0.html) | Short and permissive, with attribution and liability terms passed downstream. |
-| [**CDLA-Sharing-1.0**](https://spdx.org/licenses/CDLA-Sharing-1.0.html) | Copyleft-style: shared data, including modifications, is shared under the same agreement. |
-| [**Computational Use of Data Agreement**](https://spdx.org/licenses/C-UDA-1.0.html) | Limits use of the data to computational use. |
-| Another named licence | As the charter states. |
+Datasets follow Appendix A governance. Data contributions are subject to the licence the WG selected: CDLA-Permissive-1.0, CC0 1.0, the Open Use of Data Agreement, CDLA-Sharing-1.0, the Computational Use of Data Agreement, or another named licence. Each is described and linked in [Licences, policies and training](licences-and-resources.md#datasets).
 
 A dataset **may not be a required element** of an Approved Deliverable specification.
 
-If a project wants a licence the template does not list, the charter selects it under "Other" and names it. That is a project decision made when the charter is completed, not something a joining member negotiates. All licence and policy links are collected in [Licences, policies and training](licences-and-resources.md).
+If a project wants a licence the template does not list, the charter selects it under "Other" and names it. That is a project decision made when the charter is completed, not something a joining member negotiates.

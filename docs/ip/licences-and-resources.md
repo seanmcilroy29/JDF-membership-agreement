@@ -15,15 +15,7 @@ This page collects the licence and policy texts that the v5.0.1 package refers t
 
 Each link opens in a new tab. Links to licence texts point to the [SPDX License List](https://spdx.org/licenses/) entry, which gives the canonical identifier and a copy of the text, or to the steward's own page where one exists.
 
-## How a charter pulls these together
-
-| Material | Selected in | Choice | Where the terms are |
-| --- | --- | --- | --- |
-| Specification copyright | WG Charter §2(3), Traditional Mode | Copyright Grant to Project, CC BY 4.0, or OWF 1.0 | Appendix B, Copyright Options 1 and 2; OWFa 1.0 |
-| Specification patents | WG Charter §2(4), Traditional Mode | RAND-RF, International, OWF 1.0, W3C, or none | Appendix B, Patent Options 1 to 4 |
-| Specification copyright and patents | WG Charter §2, Community Specification mode | Fixed by the mode | The Community Specification 1.0 materials |
-| Source code | WG Charter §2 | Apache 2.0, MIT, MPL 2.0 or another named licence, plus DCO 1.1 | The licence text |
-| Datasets | WG Charter §2 | One of five named data licences or another named licence | The licence text |
+Which of these applies is set per Working Group. The map of layers is in the [IP overview](overview.md).
 
 ## Specifications: copyright
 
@@ -45,13 +37,7 @@ Each link opens in a new tab. Links to licence texts point to the [SPDX License 
 | Community Specification mode | [SPDX `Community-Spec-1.0`](https://spdx.org/licenses/Community-Spec-1.0.html) | Patent licences extend to Draft and Approved Specifications, subject to the contributor's exclusions under the licence's own exclusion section. |
 | No patent licence | n/a | Nothing is granted. Say so plainly to implementers. |
 
-The three claim definitions are not interchangeable:
-
-| Term | Used in | Defined by |
-| --- | --- | --- |
-| Necessary Claims | RAND-RF | Appendix B, Option 1 §3: claims that cannot be avoided by a technically reasonable non-infringing alternative, limited to normative portions of an Approved Deliverable within Scope. Excludes design patents. |
-| Granted Claims | Open Web Foundation | The OWFa 1.0 text |
-| Essential Claims | W3C | The W3C Patent Policy |
+The three patent claim definitions (Necessary, Granted, Essential) are not interchangeable. They are compared in [Patent modes](patent-modes.md#three-claim-definitions-three-scopes).
 
 ## Source code
 

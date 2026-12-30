@@ -23,7 +23,3 @@ These fields are completed **once, when the project is formed**, and are the sam
 ## Why §3 matters
 
 §3 decides whether a Steering Member automatically gets a Steering Committee seat. If the project chose "designated by Steering Committee consensus", a Steering Member does not have an automatic seat, and General Members or Contributors may be nominated. Check §3 before telling anyone what a level entitles them to.
-
-## Why §5 matters
-
-Fees can change only for a **later term**, and only with **at least 90 days' notice** before the current term expires.

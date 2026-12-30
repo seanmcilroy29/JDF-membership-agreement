@@ -131,7 +131,7 @@ Yes, through the "Other" option in the Working Group Charter for code and datase
 </details>
 
 <details>
-<summary>Is a contribution an assignment of copyright?</summary>
+<summary>Is a contribution an assignment of copyright? Do members keep ownership?</summary>
 
 No. Members license their contributions and keep the copyright in them; the Project takes no ownership of a contribution. Under Copyright Option 1 the Project owns the copyright in the collective work. See [Copyright](../ip/copyright.md).
 
@@ -162,13 +162,6 @@ v5.0.1 sets none: exclusions must come before Steering Committee approval. v6.0 
 <summary>What is the 45-day rule?</summary>
 
 If a member withdraws, its patent commitments still apply to claims in Draft Deliverables 45 days before it left. It is not a review period.
-
-</details>
-
-<details>
-<summary>Do they keep ownership of their contributions?</summary>
-
-Yes. They grant licences; under Copyright Option 1 the Project owns the copyright in the collective work.
 
 </details>
 
