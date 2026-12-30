@@ -37,7 +37,7 @@ The short answer for a member: **you keep the copyright in what you contribute. 
 Two points follow for anyone answering a member:
 
 - **Ownership of the collective work is not ownership of contributions.** A member's section of a specification is still its own. What the Project owns is the combined document, and the member's licence to the Project is what lets it be assembled.
-- **Staff cannot offer a different arrangement.** The Linux Foundation's approach to open-source contributions is that contributors retain copyright and make their work available under the applicable open-source licence. A request for a deed, side letter or assignment is an amendment by another name (see rule 2 in [Before anything is signed](../golden-rules.md)). Refer it to LF Legal and do not answer it yourself.
+- **Staff cannot offer a different arrangement.** The Linux Foundation's approach to open-source contributions is that contributors retain copyright and make their work available under the applicable open-source licence. A request for a deed, side letter or assignment is an amendment by another name (see [rule 2](/#rule-2)). Refer it to LF Legal and do not answer it yourself.
 
 A member that needs paperwork for its own internal reporting or audit, such as proof that it contributed and that the project accepted the work, can ask the project for a letter of acknowledgement. That records the contribution and its acceptance. It does not change who owns what, and it is for the project and LF Legal to agree. See [Open questions](../reference/open-questions.md), Q18.
 

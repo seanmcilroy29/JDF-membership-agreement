@@ -10,7 +10,7 @@ Standard answers for staff. Click a question to open it. For requests, the [Requ
 <details>
 <summary>Can an organisation change the agreement?</summary>
 
-No. Every member signs the same package as is. See [Before anything is signed](../golden-rules.md#rule-1) and [standard reply R1](../emails/index.md#r1-request-to-change-the-agreement).
+No. Every member signs the same package as is. See [Before anything is signed](/#rule-1) and [standard reply R1](../emails/index.md#r1-request-to-change-the-agreement).
 
 </details>
 

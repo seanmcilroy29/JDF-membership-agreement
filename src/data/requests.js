@@ -10,7 +10,7 @@ const REQUESTS = [
     answer: 'No. Every member signs the same Membership Agreement Package as is. Redlines and amendments are not accepted, whoever is asking. Their legal team can ask questions about what it means.',
     action: 'Send the standard reply. Offer a call to explain the terms. Do not forward a marked-up copy for review as if it could be accepted.',
     ref: 'v6.0 instructions; Project Charter §16',
-    link: '/docs/golden-rules#rule-1',
+    link: '/#rule-1',
     email: '/docs/emails#r1-request-to-change-the-agreement',
   },
   {
@@ -20,7 +20,7 @@ const REQUESTS = [
     answer: 'No. A side letter that adds terms, representations or assurances is an amendment by another name. LF Legal has declined these, pointing instead to the LF bylaws, Code of Ethics and the fact that the LF already complies with applicable law.',
     action: 'Send the side-letter reply. Copy the JDF General Manager if they push back.',
     ref: 'v5.0.1 Background; v6.0 instructions',
-    link: '/docs/golden-rules#rule-2',
+    link: '/#rule-2',
     email: '/docs/emails#r2-request-for-a-side-letter',
   },
   {

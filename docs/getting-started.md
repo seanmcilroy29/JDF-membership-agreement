@@ -19,7 +19,7 @@ It is **not** written for member companies, and it is **not legal advice**. When
 
 | If you need to… | Go to |
 | --- | --- |
-| Check the rules that apply to every agreement | [Before anything is signed](golden-rules.md) |
+| Check the rules that apply to every agreement | [Before anything is signed](/#rules) |
 | Answer a request someone has made (redline, side letter, patent carve-out…) | [Request checker](reference/request-checker.md) |
 | Reply to an organisation | [Standard replies](emails/index.md) |
 | Understand a defined term | [Glossary](reference/glossary.md) |

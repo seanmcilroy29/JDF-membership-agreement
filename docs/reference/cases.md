@@ -31,7 +31,7 @@ See: [Patent exclusions](../ip/patent-exclusions.md), [R3](../emails/index.md#r3
 
 **Lesson for staff.** Point to precedent and existing obligations. Do not draft a "softer" letter.
 
-See: [Before anything is signed](../golden-rules.md#rule-2), [R2](../emails/index.md#r2-request-for-a-side-letter)
+See: [Before anything is signed](/#rule-2), [R2](../emails/index.md#r2-request-for-a-side-letter)
 
 </details>
 
