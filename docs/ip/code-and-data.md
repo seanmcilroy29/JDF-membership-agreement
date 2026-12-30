@@ -23,7 +23,7 @@ Source code **may not be a required element** of an Approved Deliverable specifi
 
 **What the DCO is.** A certification, made by each contributor, that they wrote the contribution or otherwise have the right to submit it under the project's licence. It is conventionally recorded as a `Signed-off-by` line on each commit. It is not a licence, and it grants no patent rights. See the [Linux Foundation's guidance](https://bestpractices.linuxfoundation.org/ip/contribution-mechanisms-dco.html).
 
-**Patents in code.** The RAND-RF, W3C and OWF patent modes cover specifications only, and each says so. The patent position for code comes from the code licence: Apache 2.0 and MPL 2.0 contain express contributor patent grants, MIT contains none. Where a WG needs to know, read the licence text.
+**Patents in code.** They come from the code licence, not the patent modes: Apache 2.0 and MPL 2.0 grant them expressly, MIT does not.
 
 **Identify licences in files.** Add an [SPDX identifier](https://spdx.dev/learn/handling-license-info/) such as `SPDX-License-Identifier: Apache-2.0` to each file, so the licence of every file is unambiguous.
 
