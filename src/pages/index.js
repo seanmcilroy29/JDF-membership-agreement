@@ -52,7 +52,7 @@ function Hero() {
         </p>
         <div className={styles.buttons}>
           <Link className="button button--secondary" to="/docs/joining/how-joining-works">How joining works</Link>
-          <Link className="button button--outline button--secondary" to="/docs/golden-rules">Before anything is signed</Link>
+          <Link className="button button--secondary" to="/docs/golden-rules">Before anything is signed</Link>
         </div>
       </div>
     </header>
