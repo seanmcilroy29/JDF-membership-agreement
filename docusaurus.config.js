@@ -72,7 +72,7 @@ const config = {
         logo: { alt: 'JDF Membership Agreement guide home', src: 'img/favicon.svg' },
         items: [
           { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
-          { to: '/docs/golden-rules', label: 'Before signing', position: 'left' },
+          { to: '/#rules', label: 'Before signing', position: 'left' },
           { to: '/docs/reference/request-checker', label: 'Request checker', position: 'left' },
           { to: '/docs/reference/faq', label: 'FAQ', position: 'left' },
           { to: '/docs/reference/glossary', label: 'Glossary', position: 'left' },
@@ -88,7 +88,7 @@ const config = {
             title: 'Guide',
             items: [
               { label: 'Start here', to: '/docs/getting-started' },
-              { label: 'Before anything is signed', to: '/docs/golden-rules' },
+              { label: 'Before anything is signed', to: '/#rules' },
               { label: 'Joining and signing', to: '/docs/joining/document-package' },
               { label: 'Intellectual property', to: '/docs/ip/overview' },
               { label: 'Licences, policies and training', to: '/docs/ip/licences-and-resources' },

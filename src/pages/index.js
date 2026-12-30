@@ -6,21 +6,10 @@ import Heading from '@theme/Heading';
 
 import RequestChecker from '@site/src/components/RequestChecker';
 import Swimlane from '@site/src/components/Swimlane';
+import RuleCards from '@site/src/components/RuleCards';
 import {PARTS} from '@site/src/data/journey';
 import {LANES, STAGES, STEPS} from '@site/src/data/joining';
 import styles from './index.module.css';
-
-// "Before anything is signed": the rules that apply to every agreement, every time.
-const RULES = [
-  {title: 'The agreement is non-negotiable', text: 'Every member signs the same Membership Agreement Package, as is. No redlines, no amendments, whoever is asking.', to: '/docs/golden-rules#rule-1'},
-  {title: 'No side letters', text: 'A letter that adds terms, representations or patent carve-outs is an amendment by another name. LF Legal does not sign them.', to: '/docs/golden-rules#rule-2'},
-  {title: 'Same answer for everyone', text: 'What one organisation is told, every organisation is told. No special treatment for size, sector or urgency.', to: '/docs/golden-rules#rule-3'},
-  {title: 'The right document and fields', text: 'The project’s own pre-filled package, current version, with the level, Fund Name and contracting entity completed.', to: '/docs/golden-rules#rule-4'},
-  {title: 'Right signatures in the right places', text: 'An authorised signatory for the member; the Project Chairperson and the LF signatory on their own pages. Check every page.', to: '/docs/golden-rules#rule-5'},
-  {title: 'LF membership comes first', text: 'Steering and General sponsorship require a separate Linux Foundation membership. Check it at the start, not at signature.', to: '/docs/golden-rules#rule-6'},
-  {title: 'IP choices are already made', text: 'Copyright and patent modes are fixed in each Working Group Charter. Exclusions happen later, through the WG chair.', to: '/docs/golden-rules#rule-7'},
-  {title: 'Nothing is confidential', text: 'Everything shared in the project is non-confidential. Tell members before they contribute.', to: '/docs/golden-rules#rule-8'},
-];
 
 // Front-cover topic finder. tags feed the search box.
 const TOPICS = [
@@ -52,7 +41,7 @@ function Hero() {
         </p>
         <div className={styles.buttons}>
           <Link className="button button--secondary" to="/docs/joining/how-joining-works">How joining works</Link>
-          <Link className="button button--secondary" to="/docs/golden-rules">Before anything is signed</Link>
+          <a className="button button--secondary" href="#rules">Before anything is signed</a>
         </div>
       </div>
     </header>
@@ -121,19 +110,7 @@ function Rules() {
             Eight rules for every organisation, every time. The first matters most: <strong>the Membership Agreement is non-negotiable.</strong>
           </p>
         </div>
-        <ol className={styles.rules}>
-          {RULES.map((r, i) => (
-            <li key={r.title} className={i === 0 ? styles.ruleFirst : undefined}>
-              <Link to={r.to}>
-                <span className={styles.ruleN}>{i + 1}</span>
-                <span>
-                  <strong>{r.title}</strong>
-                  <span className={styles.ruleText}>{r.text}</span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ol>
+        <RuleCards />
       </div>
     </section>
   );

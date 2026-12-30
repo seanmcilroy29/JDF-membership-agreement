@@ -11,7 +11,8 @@ Built with Docusaurus 3, with the same structure and look as the [Appia Membersh
 | Path | Contents |
 | --- | --- |
 | `src/pages/index.js` | Front cover: "Before anything is signed" rules, topic finder, request checker, categories |
-| `docs/getting-started.md`, `docs/golden-rules.md` | How to use the guide; the rules that apply to every agreement |
+| `docs/getting-started.md` | How to use the guide |
+| `src/data/rules.js`, `src/components/RuleCards` | The eight rules and their pop-up detail (home page) |
 | `docs/joining/` | 1. Package, project fields, levels, who can join, signing |
 | `docs/governance/` | 2. Steering Committee, decisions, term and withdrawal, changing the agreement |
 | `docs/ip/` | 3. Contributions, copyright, patent modes, exclusions, code and data |

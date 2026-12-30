@@ -14,7 +14,7 @@ export const PARTS = [
 ];
 
 // Pages that sit outside the six parts.
-const START = ['getting-started', 'golden-rules'];
+const START = ['getting-started'];
 
 /**
  * Where a docs pathname sits in the journey.
