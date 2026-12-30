@@ -11,47 +11,31 @@ import Requirements from '@site/src/components/Requirements';
   watch={["Quoting the current version of a policy when the charter pins an older one (see the W3C row).", "Assuming a code licence says anything about patents. Check the licence text: some grant patent rights expressly, some are silent.", "Treating a link on this page as the governing text. The text in the project's own package governs."]}
 />
 
-This page collects the licence and policy texts that the v5.0.1 package refers to, and the training material that explains them. It is a reference, not advice: for a question about what a term means for a particular organisation, their own counsel decides.
+Licence and policy texts the v5.0.1 package refers to, and training that explains them. What each option means is on the [Copyright](copyright.md) and [Patent modes](patent-modes.md) pages. Links point to the [SPDX License List](https://spdx.org/licenses/) or the steward's own page.
 
-Each link opens in a new tab. Links to licence texts point to the [SPDX License List](https://spdx.org/licenses/) entry, which gives the canonical identifier and a copy of the text, or to the steward's own page where one exists.
-
-## How a charter pulls these together
-
-| Material | Selected in | Choice | Where the terms are |
-| --- | --- | --- | --- |
-| Specification copyright | WG Charter §2(3), Traditional Mode | Copyright Grant to Project, CC BY 4.0, or OWF 1.0 | Appendix B, Copyright Options 1 and 2; OWFa 1.0 |
-| Specification patents | WG Charter §2(4), Traditional Mode | RAND-RF, International, OWF 1.0, W3C, or none | Appendix B, Patent Options 1 to 4 |
-| Specification copyright and patents | WG Charter §2, Community Specification mode | Fixed by the mode | The Community Specification 1.0 materials |
-| Source code | WG Charter §2 | Apache 2.0, MIT, MPL 2.0 or another named licence, plus DCO 1.1 | The licence text |
-| Datasets | WG Charter §2 | One of five named data licences or another named licence | The licence text |
+Which of these applies is set per Working Group. The map of layers is in the [IP overview](overview.md).
 
 ## Specifications: copyright
 
-| Option | Licence text | What to check |
-| --- | --- | --- |
-| Copyright Grant to Project (Appendix B, Option 1) | In the package only | A licence, not an assignment. Contributors keep their copyright. Copyright in the *collective work* belongs to the Project (Option 1 §2). |
-| Creative Commons Attribution 4.0 (Option 2) | [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode) · [SPDX `CC-BY-4.0`](https://spdx.org/licenses/CC-BY-4.0.html) | Licenses copyright and related rights only. CC BY 4.0 states that patent and trademark rights are not licensed (§2(b)(2)), so the patent position comes from the WG's patent mode. |
-| Open Web Foundation 1.0 | [OWF agreements, OWFa 1.0](https://www.openwebfoundation.org/the-agreements/the-owf-1-0-agreements-granted-claims/owfa-1-0) · [OWF FAQ](https://www.openwebfoundation.org/faqs/open-web-foundation-cla-1-0-owfa-1-0-faq) | Only available with the OWF patent mode (WG Charter §2(3)). The OWFa 1.0 and the OWF CLA 1.0 each combine a copyright grant, with an attribution condition, and a patent commitment. |
-| Community Specification mode | [Community Specification 1.0 materials](https://github.com/CommunitySpecification/Community_Specification) · [SPDX `Community-Spec-1.0`](https://spdx.org/licenses/Community-Spec-1.0.html) | One licence covers both copyright and patents. It requires attribution to the Working Group, and it is not intended for source code. |
+| Option | Licence text |
+| --- | --- |
+| Copyright Grant to Project (Appendix B, Option 1) | In the package only |
+| Creative Commons Attribution 4.0 (Option 2) | [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode) · [SPDX `CC-BY-4.0`](https://spdx.org/licenses/CC-BY-4.0.html) |
+| Open Web Foundation 1.0 | [OWF agreements, OWFa 1.0](https://www.openwebfoundation.org/the-agreements/the-owf-1-0-agreements-granted-claims/owfa-1-0) · [OWF FAQ](https://www.openwebfoundation.org/faqs/open-web-foundation-cla-1-0-owfa-1-0-faq) |
+| Community Specification mode | [Community Specification 1.0 materials](https://github.com/CommunitySpecification/Community_Specification) · [SPDX `Community-Spec-1.0`](https://spdx.org/licenses/Community-Spec-1.0.html) |
 
 ## Specifications: patents
 
-| Mode | Policy text | What to check |
-| --- | --- | --- |
-| RAND-RF (Option 1) | In the package only | Defines its own **Necessary Claims**. The licence is non-sublicensable and offered to all applicants, for conformant implementations of the Approved Deliverable. |
-| International (Option 2) | [Common Patent Policy for ITU-T/ITU-R/ISO/IEC](https://www.itu.int/en/ITU-T/ipr/Pages/policy.aspx) · [ISO patents page](https://www.iso.org/patents) · [template's link](https://www.iso.org/iso-standards-and-patents.html) | The policy, guidelines and declaration form apply with project terms substituted. The policy's code of practice has the patent holder choose between licensing free of charge, licensing on reasonable terms, or not licensing; in the last case the deliverable should not depend on the patent. |
-| Open Web Foundation 1.0 (Option 3) | [OWFa 1.0](https://www.openwebfoundation.org/the-agreements/the-owf-1-0-agreements-granted-claims/owfa-1-0) | Uses **Granted Claims**. Binds the current and one prior version of each Approved Deliverable. |
-| W3C (Option 4) | [W3C Patent Policy, 5 February 2004 (updated 1 August 2017)](https://www.w3.org/Consortium/Patent-Policy-20170801/) · [W3C Patent Policy, current](https://www.w3.org/policies/patent-policy/) | Uses **Essential Claims** as the W3C Patent Policy defines them. The template links to the **2004** version, so quote that one unless LF Legal says otherwise. See [Open questions](../reference/open-questions.md), Q12. |
-| Community Specification mode | [SPDX `Community-Spec-1.0`](https://spdx.org/licenses/Community-Spec-1.0.html) | Patent licences extend to Draft and Approved Specifications, subject to the contributor's exclusions under the licence's own exclusion section. |
-| No patent licence | n/a | Nothing is granted. Say so plainly to implementers. |
+| Mode | Policy text |
+| --- | --- |
+| RAND-RF (Option 1) | In the package only |
+| International (Option 2) | [Common Patent Policy for ITU-T/ITU-R/ISO/IEC](https://www.itu.int/en/ITU-T/ipr/Pages/policy.aspx) · [ISO patents page](https://www.iso.org/patents) · [template's link](https://www.iso.org/iso-standards-and-patents.html) |
+| Open Web Foundation 1.0 (Option 3) | [OWFa 1.0](https://www.openwebfoundation.org/the-agreements/the-owf-1-0-agreements-granted-claims/owfa-1-0) |
+| W3C (Option 4) | [W3C Patent Policy, 5 February 2004 (updated 1 August 2017)](https://www.w3.org/Consortium/Patent-Policy-20170801/) · [W3C Patent Policy, current](https://www.w3.org/policies/patent-policy/) |
+| Community Specification mode | [SPDX `Community-Spec-1.0`](https://spdx.org/licenses/Community-Spec-1.0.html) |
+| No patent licence | n/a |
 
-The three claim definitions are not interchangeable:
-
-| Term | Used in | Defined by |
-| --- | --- | --- |
-| Necessary Claims | RAND-RF | Appendix B, Option 1 §3: claims that cannot be avoided by a technically reasonable non-infringing alternative, limited to normative portions of an Approved Deliverable within Scope. Excludes design patents. |
-| Granted Claims | Open Web Foundation | The OWFa 1.0 text |
-| Essential Claims | W3C | The W3C Patent Policy |
+The three patent claim definitions (Necessary, Granted, Essential) are not interchangeable. They are compared in [Patent modes](patent-modes.md#three-claim-definitions-three-scopes).
 
 ## Source code
 

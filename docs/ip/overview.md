@@ -28,20 +28,4 @@ The layers do not overlap. The copyright and patent modes apply to specification
 
 ## Licence, not assignment
 
-Under every option in Appendix B, a member **licenses** its contributions. It keeps the copyright in its own material, and the Project takes no ownership of it. The one transfer of ownership is of the *collective work* under Copyright Option 1, which belongs to the Project. A request to assign copyright in a contribution is a different arrangement from anything in the package, so refer it to LF Legal before answering. The full table is in [Copyright: who owns what](copyright.md#who-owns-what).
-
-## What staff most often get wrong
-
-- Telling an organisation it can choose its own patent terms. It cannot; the WG has chosen.
-- Treating an exclusion request as a negotiation of the agreement. It is a separate process with its own timing. See [Patent exclusions](patent-exclusions.md).
-- Forgetting that a patent commitment is made by **Joining** a WG, not by signing the Membership Agreement.
-- Assuming the three patent claim definitions (Necessary, Granted, Essential) mean the same thing. They do not. See [Patent modes](patent-modes.md).
-
-## Pages in this section
-
-- [Contributions](contributions.md)
-- [Copyright](copyright.md)
-- [Patent modes](patent-modes.md)
-- [Patent exclusions](patent-exclusions.md)
-- [Source code and datasets](code-and-data.md)
-- [Licences, policies and training](licences-and-resources.md)
+A member **licenses** its contributions and keeps the copyright in them. See [Copyright: who owns what](copyright.md#who-owns-what).

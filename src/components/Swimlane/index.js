@@ -1,4 +1,5 @@
-import React, {useState} from 'react';
+import React, {useEffect, useRef, useState} from 'react';
+import {createPortal} from 'react-dom';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import styles from './styles.module.css';
@@ -8,14 +9,31 @@ import styles from './styles.module.css';
  * Props: lanes [{id,label}], stages [{id,label,color}], steps [{n,lane,stage,title,text,does[],output,to,toLabel}]
  * Compact mode (home page) hides the long text list.
  */
-export default function Swimlane({lanes, stages, steps, compact = false, initial = 5}) {
-  const [active, setActive] = useState(initial);
+export default function Swimlane({lanes, stages, steps, compact = false}) {
+  const [active, setActive] = useState(null);
+  const [mounted, setMounted] = useState(false);
+  const lastFocus = useRef(null);
+  useEffect(() => setMounted(true), []);
   const [role, setRole] = useState(null);
   const [stage, setStage] = useState(null);
   const cols = steps.length;
   const laneIdx = (id) => lanes.findIndex((l) => l.id === id);
   const stageOf = (id) => stages.find((s) => s.id === id);
-  const cur = steps.find((s) => s.n === active) || steps[0];
+  const cur = steps.find((s) => s.n === active);
+  const close = () => { setActive(null); lastFocus.current?.focus?.(); };
+  const go = (d) => setActive((n) => Math.min(cols, Math.max(1, n + d)));
+  useEffect(() => {
+    if (!active) return undefined;
+    const key = (e) => {
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowRight') go(1);
+      if (e.key === 'ArrowLeft') go(-1);
+    };
+    document.addEventListener('keydown', key);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => { document.removeEventListener('keydown', key); document.body.style.overflow = prev; };
+  }, [active]);
   const dim = (s) => (role && s.lane !== role) || (stage && s.stage !== stage);
 
   const bands = [];
@@ -66,11 +84,10 @@ export default function Swimlane({lanes, stages, steps, compact = false, initial
               key={s.n}
               id={`sw-step-${s.n}`}
               type="button"
-              aria-pressed={active === s.n}
-              aria-controls="sw-detail"
-              onClick={() => setActive(s.n)}
+              aria-haspopup="dialog"
+              onClick={(e) => { lastFocus.current = e.currentTarget; setActive(s.n); }}
               onKeyDown={(e) => move(e, s.n)}
-              className={clsx(styles.step, active === s.n && styles.active, dim(s) && styles.dim)}
+              className={clsx(styles.step, dim(s) && styles.dim)}
               style={{gridColumn: s.n + 1, gridRow: laneIdx(s.lane) + 2, '--c': stageOf(s.stage).color}}
             >
               <span className={styles.n}>{s.n}</span>
@@ -80,23 +97,30 @@ export default function Swimlane({lanes, stages, steps, compact = false, initial
         </div>
       </div>
 
-      <div id="sw-detail" className={styles.detail} style={{'--c': stageOf(cur.stage).color}} aria-live="polite">
-        <div className={styles.dHead}>
-          <span className={styles.dn}>{cur.n}</span>
-          <div>
-            <h3 className={styles.dTitle}>{cur.title}</h3>
-            <p className={styles.dMeta}><strong>{lanes[laneIdx(cur.lane)].label}</strong> · {stageOf(cur.stage).label}</p>
+      {cur && mounted && createPortal(
+        <div className={styles.backdrop} onClick={close} role="presentation">
+          <button type="button" className={clsx(styles.arrow, styles.arrowL)} disabled={cur.n === 1} aria-label="Previous step" onClick={(e) => { e.stopPropagation(); go(-1); }}>‹</button>
+          <div className={styles.modal} role="dialog" aria-modal="true" aria-label={`Step ${cur.n}: ${cur.title}`} style={{'--c': stageOf(cur.stage).color}} onClick={(e) => e.stopPropagation()}>
+            <button type="button" className={styles.close} aria-label="Close" onClick={close} autoFocus>×</button>
+            <div className={styles.dHead}>
+              <span className={styles.dn}>{cur.n}</span>
+              <div>
+                <h3 className={styles.dTitle}>{cur.title}</h3>
+                <p className={styles.dMeta}><strong>{lanes[laneIdx(cur.lane)].label}</strong> · {stageOf(cur.stage).label} · step {cur.n} of {cols}</p>
+              </div>
+            </div>
+            <p>{cur.text}</p>
+            <ul>{cur.does.map((d) => <li key={d}>{d}</li>)}</ul>
+            <p className={styles.out}><strong>Result:</strong> {cur.output}</p>
+            <div className={styles.dNav}>
+              <Link to={cur.to} target="_blank" rel="noopener noreferrer" className={styles.guideLink}>{cur.toLabel} →</Link>
+              <span className={styles.hint}>← → to move · Esc or click outside to close</span>
+            </div>
           </div>
-        </div>
-        <p>{cur.text}</p>
-        <ul>{cur.does.map((d) => <li key={d}>{d}</li>)}</ul>
-        <p className={styles.out}><strong>Result:</strong> {cur.output}</p>
-        <div className={styles.dNav}>
-          <button type="button" className={styles.navBtn} disabled={cur.n === 1} onClick={() => setActive(cur.n - 1)}>← Previous step</button>
-          <Link to={cur.to} target="_blank" rel="noopener noreferrer" className={styles.guideLink}>{cur.toLabel} →</Link>
-          <button type="button" className={styles.navBtn} disabled={cur.n === cols} onClick={() => setActive(cur.n + 1)}>Next step →</button>
-        </div>
-      </div>
+          <button type="button" className={clsx(styles.arrow, styles.arrowR)} disabled={cur.n === cols} aria-label="Next step" onClick={(e) => { e.stopPropagation(); go(1); }}>›</button>
+        </div>,
+        document.body,
+      )}
       {!compact && (
         <p className={styles.caption}>
           The agreement template only requires the signatures. The enrolment tool, who sends the envelope and how onboarding works are set by each project, so check yours with the project PM.

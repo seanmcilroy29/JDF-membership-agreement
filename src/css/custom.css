@@ -88,7 +88,7 @@
 .footer { --ifm-footer-background-color: var(--jdf-hero-start); }
 .footer__logo { margin-bottom: 1rem; }
 
-table { display: table; width: 100%; }
+table { display: table; width: auto; max-width: 100%; }
 
 /* ---- Page polish ---- */
 .markdown h1 { font-size: 2.2rem; letter-spacing: -0.01em; }
@@ -220,3 +220,34 @@ article .badge, .markdown strong { letter-spacing: 0; }
 
 /* Reference tables of licences and policies */
 .markdown table td code { white-space: nowrap; }
+
+/* ---- Compact reading density: more on screen, less scrolling ---- */
+:root {
+  --ifm-font-size-base: 88%;
+  --ifm-line-height-base: 1.48;
+  --ifm-leading: 0.8rem;
+  --ifm-leading-desktop: 0.8rem;
+  --ifm-table-cell-padding: 0.35rem 0.6rem;
+  --ifm-container-width-xl: 1500px;
+  --ifm-h1-font-size: 1.9rem;
+  --ifm-h2-font-size: 1.35rem;
+  --ifm-h3-font-size: 1.1rem;
+  --ifm-heading-margin-bottom: 0.5rem;
+  --ifm-menu-link-padding-vertical: 0.3rem;
+  --ifm-alert-padding-vertical: 0.6rem;
+  --ifm-code-font-size: 88%;
+}
+.markdown h1 { font-size: 1.9rem; margin-bottom: 0.75rem; }
+.markdown h2 { margin-top: 1.4rem; padding-bottom: 0.2rem; border-bottom-width: 2px; }
+.markdown h3 { margin-top: 1rem; }
+.markdown table { font-size: 0.93em; }
+.markdown details { padding: 0 1rem; margin: 0 0 0.5rem; }
+.markdown details > summary { padding: 0.55rem 2rem 0.55rem 0 !important; }
+.markdown details[open], .markdown details[data-collapsed='false'] { padding-bottom: 0.6rem; }
+.markdown ul, .markdown ol { margin-bottom: 0.7rem; }
+.markdown li + li { margin-top: 0.15rem; }
+.theme-doc-sidebar-container .menu__link { font-size: 0.8rem; }
+.table-of-contents__link { font-size: 0.8rem; }
+@media screen and (min-width: 997px) {
+  .theme-doc-markdown, article > .theme-doc-markdown { max-width: none; }
+}

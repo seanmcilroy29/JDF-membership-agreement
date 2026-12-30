@@ -36,20 +36,6 @@ Usually, if the document is unchanged. Agree the route with membership operation
 </details>
 
 <details>
-<summary>Who countersigns for the project?</summary>
-
-The Project Chairperson (or a delegate) signs the Membership Agreement. The Linux Foundation signs only the Project Sponsorship Agreement.
-
-</details>
-
-<details>
-<summary>When does membership start?</summary>
-
-When the Project countersigns the Membership Agreement. The one-year term runs from that date.
-
-</details>
-
-<details>
 <summary>Does a subsidiary need to sign separately?</summary>
 
 No, if it is an Affiliate (over 50% control) of a member: it is already covered. See [Who can join](../joining/who-can-join.md).
@@ -93,20 +79,6 @@ The Linux Foundation, under the Project Sponsorship Agreement. Make sure the Fun
 
 </details>
 
-<details>
-<summary>Can fees be refunded?</summary>
-
-No. The Sponsorship Agreement gives no refunds for any reason.
-
-</details>
-
-<details>
-<summary>Can fees change?</summary>
-
-Only for a later term, with at least 90 days’ notice before the current term ends.
-
-</details>
-
 ## Intellectual property
 
 <details>
@@ -131,7 +103,7 @@ Yes, through the "Other" option in the Working Group Charter for code and datase
 </details>
 
 <details>
-<summary>Is a contribution an assignment of copyright?</summary>
+<summary>Is a contribution an assignment of copyright? Do members keep ownership?</summary>
 
 No. Members license their contributions and keep the copyright in them; the Project takes no ownership of a contribution. Under Copyright Option 1 the Project owns the copyright in the collective work. See [Copyright](../ip/copyright.md).
 
@@ -158,60 +130,3 @@ v5.0.1 sets none: exclusions must come before Steering Committee approval. v6.0 
 
 </details>
 
-<details>
-<summary>What is the 45-day rule?</summary>
-
-If a member withdraws, its patent commitments still apply to claims in Draft Deliverables 45 days before it left. It is not a review period.
-
-</details>
-
-<details>
-<summary>Do they keep ownership of their contributions?</summary>
-
-Yes. They grant licences; under Copyright Option 1 the Project owns the copyright in the collective work.
-
-</details>
-
-<details>
-<summary>Is a comment in a meeting a contribution?</summary>
-
-It can be, if it is submitted to improve a deliverable and included. Only material conspicuously marked in writing as not a contribution is excluded.
-
-</details>
-
-## Governance and participation
-
-<details>
-<summary>How many votes does a company group get?</summary>
-
-One, however many people attend.
-
-</details>
-
-<details>
-<summary>Can Contributors vote?</summary>
-
-Not on decisions that need a Supermajority Vote.
-
-</details>
-
-<details>
-<summary>Can a non-member attend a WG meeting?</summary>
-
-Only with WG Approval and a signed Non-Member Agreement (Appendix C).
-
-</details>
-
-<details>
-<summary>Is anything they share kept confidential?</summary>
-
-No. Everything in the project is non-confidential. They must not publish project information without approval.
-
-</details>
-
-<details>
-<summary>How do they leave?</summary>
-
-Written notice to the Chairperson, effective on receipt. Existing commitments survive.
-
-</details>

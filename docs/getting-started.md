@@ -7,7 +7,7 @@ title: "Start here"
 
 The Joint Development Foundation (JDF) Membership Agreement Package is what every organisation signs to join a JDF project. It is a set of linked documents: a one-page Membership Agreement, a Project Charter, one or more Working Group Charters, three appendices (traditional-mode governance, IP options, non-member agreement) and, for funded projects, a Project Sponsorship Agreement with the Linux Foundation.
 
-This guide breaks the package down **from the top**, into six parts. The parts follow the order an organisation meets the package, and each page shows where it sits on a colour bar that runs from cool (start) to warm (finish). Every page opens with a red **Must** panel that lists the mandatory requirements and the clause they come from. Explanation, and lessons from real cases, sit underneath.
+Each page shows where it sits on a colour bar that runs from cool (start) to warm (finish), and opens with a red **Must** panel that lists the mandatory requirements and the clause they come from. Explanation sits underneath.
 
 ## Who it is for
 
@@ -21,22 +21,15 @@ It is **not** written for member companies, and it is **not legal advice**. When
 | --- | --- |
 | Check the rules that apply to every agreement | [Before anything is signed](golden-rules.md) |
 | Answer a request someone has made (redline, side letter, patent carve-out…) | [Request checker](reference/request-checker.md) |
-| Look up one part of the agreement | The sidebar, or the topic finder on the home page |
 | Reply to an organisation | [Standard replies](emails/index.md) |
 | Understand a defined term | [Glossary](reference/glossary.md) |
 | Find a licence or patent policy text, or a course on the subject | [Licences, policies and training](ip/licences-and-resources.md) |
 | See what went wrong before | [Lessons from real cases](reference/cases.md) |
+| See how joining works, step by step | [How joining works](joining/how-joining-works.md) |
 
-## The six categories
+## How the parts are ordered
 
-1. **[Joining and signing](joining/document-package.md):** the package, the project fields, levels, who can join, signatures.
-2. **[Governance](governance/steering-committee.md):** the Steering Committee, the Chairperson, decision-making, term and withdrawal.
-3. **[Working groups](working-groups/charters-and-joining.md):** charters, joining, specification modes, the deliverable lifecycle, non-members.
-4. **[Intellectual property](ip/overview.md):** contributions, copyright, patent modes, exclusions, source code and datasets, and the [licences, policies and training](ip/licences-and-resources.md) that explain them.
-5. **[Legal terms](legal/confidentiality.md):** confidentiality, antitrust, export, marks, warranties, governing law.
-6. **[Fees and sponsorship](fees/sponsorship.md):** the Project Sponsorship Agreement and the Directed Fund.
-
-Working groups come before intellectual property on purpose. The IP commitments attach to a Working Group's deliverables and begin when a member **Joins** that group, so the terms *Join*, *Scope*, *Draft Deliverable* and *Approved Deliverable* need to be clear first.
+The six parts (joining and signing, governance, working groups, intellectual property, legal terms, fees) follow the order an organisation meets the package. They are listed in the sidebar and on the [home page](/). Working groups come before intellectual property on purpose: the IP commitments attach to a Working Group's deliverables and begin when a member **Joins** that group, so *Join*, *Scope*, *Draft Deliverable* and *Approved Deliverable* need to be clear first.
 
 ## Which version this guide follows
 

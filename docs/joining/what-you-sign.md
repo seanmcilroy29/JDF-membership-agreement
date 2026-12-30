@@ -37,18 +37,13 @@ Area 3 applies to Steering and General Members only. Contributors do not pay a f
 
 **Authorised signatory.** The person signing must be able to bind the organisation and the Affiliates that will participate. If they cannot, the organisation needs a different signatory before the envelope is sent. See [Who can join](./who-can-join.md).
 
-**Countersignature.** The Chairperson signs after the member. The member's one-year term starts on that date. The LF signature belongs on the Sponsorship Agreement only.
+**Countersignature.** The Chairperson signs after the member, and the one-year term starts on that date ([Signing](signing.md)). The LF signature belongs on the Sponsorship Agreement only.
 
 **Fund Name.** It is pre-filled in some projects and blank in others. A blank Fund Name leaves procurement unable to tell which project the invoice is for.
 
 ## After execution
 
-1. The executed package is sent to the member and filed.
-2. The billing contact is invoiced for funded levels, due within 30 days.
-3. The project PM welcomes the organisation.
-4. Each participant registers with a work email, on an approved domain where the project uses that control.
-
-See [How joining works](./how-joining-works.md) for the full sequence, and [Signing and countersigning](./signing.md) for the checklist.
+The executed package is filed, the billing contact is invoiced for funded levels, and onboarding follows. See steps 7 to 9 of [How joining works](how-joining-works.md).
 
 ## Final check
 

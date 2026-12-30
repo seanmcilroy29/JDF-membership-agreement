@@ -106,7 +106,7 @@ function HowMembershipWorks() {
         Nine steps across four roles. Pick a step to see who does it and what they sign, or filter to your own role.
         {' '}<Link to="/docs/joining/what-you-sign">What you sign, page by page →</Link>
       </p>
-      <Swimlane lanes={LANES} stages={STAGES} steps={STEPS} compact initial={5} />
+      <Swimlane lanes={LANES} stages={STAGES} steps={STEPS} compact />
     </section>
   );
 }

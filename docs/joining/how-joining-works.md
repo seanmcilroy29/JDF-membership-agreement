@@ -6,7 +6,7 @@ title: "How joining works"
 import Swimlane from '@site/src/components/Swimlane';
 import {LANES, STAGES, STEPS} from '@site/src/data/joining';
 
-Joining is nine steps across four roles. Click a step to see who does it and what the result is. Use the filters to see only your own role.
+Joining is nine steps across four roles. Click a step to open it. Use the arrows to move between steps, and the filters to see only your own role.
 
 <Swimlane lanes={LANES} stages={STAGES} steps={STEPS} />
 
